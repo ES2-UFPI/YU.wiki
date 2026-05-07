@@ -33,7 +33,7 @@ O módulo de Hábitos gerencia o registro da execução das atividades. Utilizan
 
 A camada de Domínio, por representar o núcleo imutável do sistema, não é dividida em submódulos de ação, mas organizada em Entidades Principais, Regras de Negócio e Contratos de Repositório.
 
-As Entidades definem os conceitos independentes de tecnologia: o Usuário (perfil, XP), o Progresso (metas e andamento), a Sessão Contextual (dados do momento) e a Recomendação (a sugestão em si). As Regras de Negócio centralizam validações gerais do sistema, como o cálculo matemático do XP, as de validações de progresso e a lógica das recomendações. Por fim, os Contratos de Repositório definem o que é estritamente necessário salvar ou buscar para que o sistema funcione, sem especificar como essas operações serão executadas, transferindo essa responsabilidade estrutural para a camada mais externa.
+As Entidades definem os conceitos independentes de tecnologia: o Usuário (perfil, XP), o Progresso (metas e andamento), a Sessão Contextual (dados do momento) e a Recomendação (a sugestão em si). As Regras de Negócio centralizam validações gerais do sistema, como o cálculo matemático do XP, as de validações de progresso. Por fim, os Contratos de Repositório definem o que é estritamente necessário salvar ou buscar para que o sistema funcione, sem especificar como essas operações serão executadas, transferindo essa responsabilidade estrutural para a camada mais externa.
 
 ***
 
