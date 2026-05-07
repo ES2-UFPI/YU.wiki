@@ -45,7 +45,3 @@ A camada de Infraestrutura abriga a execução técnica dos contratos definidos 
 A parte de Persistência de Dados implementa os repositórios (Hábitos, Usuários, Sessões e Recomendações) utilizando Prisma ORM sobre PostgreSQL. Esses dados residem no servidor e consistem naquilo que é estrutural e pertencente ao YU.
 
 A parte de Serviços Externos funciona encapsulando APIs de terceiros; ela atua conectando o Sensor Adapter (GPT, tempo de tela, passos), o serviço de Clima (OpenWeatherMap) e as Notificações (FCM) e a Autenticação (Firebase Auth). Esses adaptadores nunca persistem informações estruturais do YU; eles consomem e devolvem dados contextuais via chamadas HTTP que são descartados pelo sistema após o uso.
-
-***
-## Visão Geral da Arquitetura
-![alt](https://media.discordapp.net/attachments/1485022454819590329/1501740598758215690/final.png?ex=69fd2c6b&is=69fbdaeb&hm=fb591e9d548d55c1427219f4c2bc597aba9cec27ec59e90157acbda6ba8b9520&=&format=webp&quality=lossless&width=971&height=800)
