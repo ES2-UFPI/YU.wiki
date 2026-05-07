@@ -6,4 +6,4 @@ O dispositivo móvel se comunica com o servidor da aplicação via HTTPS/JSON, �
 
 Paralelamente, o dispositivo móvel também se comunica via HTTPS diretamente com os serviços externos, Firebase Auth para autenticação do usuário, OpenWeatherMap para obtenção de dados climáticos e FCM para recebimento de notificações push. Esses serviços estão agrupados em um container tracejado para deixar explícito que não pertencem ao YU e são apenas consumidos pela aplicação.
 
-Uma observação importante sobre o diagrama: ele omite a seta do servidor para o FCM, na prática, as notificações push são disparadas pelo servidor, não pelo dispositivo. O dispositivo apenas as recebe. Isso vale mencionar na descrição textual para evitar interpretação equivocada.
+Uma observação importante sobre o diagrama: ele omite a seta do servidor para o FCM, na prática, as notificações push são disparadas pelo servidor, não pelo dispositivo. O dispositivo apenas as recebe.
