@@ -10,6 +10,9 @@ falar dos modulos indivudualmente aqui.
 ## Camada de Aplicação
 ![alt](https://media.discordapp.net/attachments/1485022454819590329/1501740597084688563/camada_aplicacao.png?ex=69fd2c6b&is=69fbdaeb&hm=50e20e96cdb07e5e22a9ef69df0c32e30cb10ff89af89a30194988304d1b19b0&=&format=webp&quality=lossless&width=1328&height=800)
 
+<img width="1486" height="895" alt="modulos_aplicacao" src="https://github.com/user-attachments/assets/901c744f-111a-4c54-b2fa-160d2814ed69" />
+
+
 falar dos modulos aqui, pode ser só os modulo que utilizam algum padrão de projeto.
 
 ***
