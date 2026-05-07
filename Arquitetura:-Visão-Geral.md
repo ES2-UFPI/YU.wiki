@@ -1,7 +1,7 @@
 # **Visão Geral**
 ![](https://media.discordapp.net/attachments/1485022454819590329/1501622005232046313/Novo_mural.png?ex=69fcbdf8&is=69fb6c78&hm=fe4b99c462b01fd966a4b3d978d6e976f6e555834b483795ad23ce382150a3e2&=&format=webp&quality=lossless&width=734&height=929)
 
-O YU adota o padrão arquitetural em Camadas (Layered Architecture), com 4 níveis hierárquicos. A dependência sempre flui para baixo: camadas superiores consomem serviços das inferiores, nunca o contrário.
+O YU adota o padrão arquitetural em Camadas (Layered Architecture), com 4 níveis hierárquicos.
 
 ***
 
