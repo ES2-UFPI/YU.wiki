@@ -49,7 +49,7 @@ A parte de Serviços Externos funciona encapsulando APIs de terceiros; ela atua 
 
 ***
 
-# **Diagrama da Implementação**
+# **Detalhes da Implementação**
 
 ## Diagrama da Camada de Apresentação
 
