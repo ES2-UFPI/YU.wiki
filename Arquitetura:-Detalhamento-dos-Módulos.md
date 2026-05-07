@@ -29,7 +29,7 @@ O módulo de Hábitos gerencia o registro da execução das atividades. Utilizan
 ***
 
 ## Camada de Domínio
-![alt](https://media.discordapp.net/attachments/1485022454819590329/1501740597927743568/camada_dominio.png?ex=69fd2c6b&is=69fbdaeb&hm=2785259057488a6b9671027da9bd3b34402fcc1b35a262170efab2b3f918d5b9&=&format=webp&quality=lossless&width=1328&height=800)
+![alt](https://cdn.discordapp.com/attachments/1485022454819590329/1501786372388683846/camada_dominio.png?ex=69fd570d&is=69fc058d&hm=bb15df643cdd8474027e2b71ad9bb7204ef958943288fca02a0c3301fba1383e)
 
 A camada de Domínio, por representar o núcleo imutável do sistema, não é dividida em submódulos de ação, mas organizada em Entidades Principais, Regras de Negócio e Contratos de Repositório.
 
