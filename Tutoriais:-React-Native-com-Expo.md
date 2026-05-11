@@ -35,7 +35,6 @@ Após instalar, abra o terminal e rode:
  
 ```bash
 node -v   # deve exibir v20.x.x
-npm -v    # deve exibir 10.x.x ou superior
 ```
  
 > Se os comandos não forem reconhecidos, feche e reabra o terminal após a instalação.
