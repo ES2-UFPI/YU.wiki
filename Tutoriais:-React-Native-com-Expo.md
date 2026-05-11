@@ -22,7 +22,9 @@ Há duas formas de visualizar o app durante o desenvolvimento:
 ## 1. Node.js
  
 O Node.js é a base de toda a stack. Tanto o Expo quanto o TypeScript dependem dele para rodar.
- 
+
+OBS: Não é necessário fazer a instalção direta do TypeScript, pois na config do projeto com template Expo garante a instalção e configuração do TypeScript automaticamente como dependência do projeto.
+
 Acesse https://nodejs.org e baixe o instalador da versão **LTS** (Long Term Support), que é a versão estável recomendada. O site detecta automaticamente o seu sistema operacional e exibe o instalador correto.
  
 Execute o instalador e siga os passos normalmente, mantendo todas as opções padrão.
