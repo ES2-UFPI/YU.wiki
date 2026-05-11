@@ -46,10 +46,10 @@ node -v   # deve exibir v20.x.x
  
 O Expo é o framework que usamos por cima do React Native. Ele facilita o acesso a recursos nativos do dispositivo (câmera, sensores, notificações) e elimina a necessidade de configurar Android Studio ou Xcode para a maioria dos casos.
  
-A CLI (Command Line Interface) é a ferramenta que permite criar projetos, rodar o servidor de desenvolvimento e fazer builds.
+Instalação do expo global na máquina:
  
 ```bash
-npm install -g expo-cli
+npm install expo -g
 ```
  
 Verifique a instalação:
