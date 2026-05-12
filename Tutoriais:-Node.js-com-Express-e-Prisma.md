@@ -108,16 +108,6 @@ Crie os diretórios que vão abrigar o código da aplicação:
 mkdir -p src/lib src/routes
 ```
 
-Crie o arquivo `.gitignore` na raiz do projeto para evitar que arquivos sensíveis e dependências sejam enviados ao repositório:
-
-```bash
-# .gitignore
-node_modules/
-.env
-dist/
-generated/
-```
-
 ---
 
 ### 2.3 Instalando as Dependências
