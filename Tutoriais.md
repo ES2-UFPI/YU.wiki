@@ -63,7 +63,25 @@ Volte a tela de Visão Geral do Projeto e na parte superior clique em adicionar 
 
 ![adicionar sdk](https://github.com/user-attachments/assets/8c61a5c1-7c32-4abe-878d-25a5d89b2da3)
 
-### 2.2. 
+### 2.2. Instalando o SDK no projeto
+
+Antes de começar a instalação, baixe as seguintes dependências:
+
+```bash
+npx expo install firebase
+npx expo install @react-native-async-storage/async-storage
+```
+Após isso, crie ou utilize uma pasta e dentro dela crie o arquivo firebase.ts. Dentro dele cole o objeto que foi gerado após registrar o app na plataforma do Firebase e adicione a seguinte linha codigo no final: export const auth = getAuth(app).
+
+![arquivo firebase.ts](https://github.com/user-attachments/assets/4698262e-8e5b-4255-9b4a-649907e3818c)
+
+ATENÇÃO, estas credenciais estão expostas assim apenas para o exemplo, dentro de uma aplicação real essas credenciais não sobem para um repositório publico.
+
+Após isso, a autenticação já pode ser feita importando o auth dentro dos módulos desejados, para testar digite:
+```bash
+npm expo start
+```
+Se tudo estiver correto, um QR Code será gerado e pode ser escaneado por meio do app Expo Go.
 
 ## 5. Referências
 [What is Firebase and how to use it](https://youtu.be/p9pgI3Mg-So?si=ykMC-XR8ayfoT7TV) 
