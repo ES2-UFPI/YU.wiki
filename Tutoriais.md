@@ -7,19 +7,28 @@ Antes de começar, certifique-se de que as ferramentas abaixo estão instaladas 
 
 Baixe e instale o Node.js v20 em [nodejs.org](https://nodejs.org/). Escolha a versão LTS. Para verificar se a instalação funcionou:
 
-bashnode --version   # deve exibir v20.x.x
+```
+bash
+node --version   # deve exibir v20.x.x
 npm --version    # deve exibir 10.x.x
+```
 
 ### Git
 Baixe em [git-scm.com](https://git-scm.com/). Após instalar:
 bashgit --version    # deve exibir git version 2.x.x
 Configure seu nome e e-mail (necessário para commitar):
-bashgit config --global user.name "Seu Nome"
+```
+bash
+git config --global user.name "Seu Nome"
 git config --global user.email "seu@email.com"
+```
 
 ### Expo CLI
 
-bashnpm install -g expo-cli
+```
+bash
+npm install -g expo-cli
+```
 
 ### Expo Go (celular) ou emulador
 
