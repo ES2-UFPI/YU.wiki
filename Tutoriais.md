@@ -1,6 +1,6 @@
 # Firebase Auth · OpenWeatherMap · Deploy (Railway)
 
-## 1. Preparação do ambiente# 
+## 1. Preparação do ambiente
 Antes de começar, certifique-se de que as ferramentas abaixo estão instaladas na sua máquina.
 
 ### Node.js
