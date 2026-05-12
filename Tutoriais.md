@@ -153,3 +153,5 @@ Com isso, já é possível adicionar uma opção para exibir os dados retornados
 [What is Firebase and how to use it](https://youtu.be/p9pgI3Mg-So?si=ykMC-XR8ayfoT7TV) 
 
 [AUTENTICAÇÃO DO FIREBASE COM EMAIL E SENHA](https://youtu.be/LI0YcHMu9P4?si=pEDkUav7Mr0riV-k)
+
+[How to Use Open Weather API & Test with Postman for Beginners | Tutorial & Step-by-step Guide](https://youtu.be/Fks_QxwVpW8?si=1HV_0SVO4XxtPRIQ)
