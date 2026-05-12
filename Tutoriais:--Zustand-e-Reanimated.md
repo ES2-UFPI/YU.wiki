@@ -342,7 +342,7 @@ meu-app/
 ├── store/
 │   └── useCounterStore.ts      # estado global com Zustand 
 ├── babel.config.js             # plugin do Reanimated configurado
-├── app.json                    # newArchEnabled: false
+├── app.json                    
 ├── package.json
 └── tsconfig.json
 ```
