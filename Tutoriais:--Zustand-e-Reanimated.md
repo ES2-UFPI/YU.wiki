@@ -277,7 +277,7 @@ export default function GoalScreen() {
   return (
     <View style={styles.container}>
       {atingiu ? (
-        <Text style={styles.conquista}>🎯 Objetivo alcançado!</Text>
+        <Text style={styles.conquista}>Objetivo alcançado!</Text>
       ) : (
         <>
           <Text style={styles.label}>Progresso</Text>
