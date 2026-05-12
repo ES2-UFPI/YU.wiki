@@ -83,6 +83,72 @@ npm expo start
 ```
 Se tudo estiver correto, um QR Code será gerado e pode ser escaneado por meio do app Expo Go.
 
+### 3. OpenWeatherMap
+
+A OpenWeatherMap é uma API REST que fornece dados meteorológicos em tempo real. Usaremos o endpoint Current Weather Data para buscar temperatura, sensação térmica e condição climática de qualquer cidade. 
+
+### 3.1 Criando conta e obtendo a API Key
+
+1. Acesse [openweathermap.org](https://openweathermap.org/) e clique em "Sign Up" no canto superior direito
+2. Preencha o formulário de cadastro gratuito e confirme o e-mail
+3. Após o login, clique no seu nome de usuário → "My API Keys"
+4. Copie a chave padrão chamada Default
+
+### 3.2 Criando um serviço de clima
+
+Para exemplificar melhor a utilização da API, criaremos o weather.ts:
+
+```bash
+// Define o formato dos dados que vamos extrair da resposta da API
+export interface DadosClima {
+  cidade: string;
+  temperatura: number;       // em °C
+  sensacaoTermica: number;   // em °C
+  descricao: string;         // ex: "céu limpo"
+  umidade: number;           // em %
+  urlIcone: string;          // URL da imagem do ícone do clima
+}
+
+export async function getClima(cidade: string): Promise<DadosClima> {
+  // Substitua pela sua chave 
+  const KEY = "SUA_CHAVE_AQUI";
+
+  const url =
+    `https://api.openweathermap.org/data/2.5/weather` +
+    `?q=${encodeURIComponent(cidade)}` +
+    `&appid=${KEY}` +
+    `&units=metric` +
+    `&lang=pt_br`;
+
+  const resposta = await fetch(url);
+
+  // Trata erros HTTP antes de tentar ler o JSON
+  if (!resposta.ok) {
+    if (resposta.status === 404) {
+      throw new Error(`Cidade "${cidade}" não encontrada.`);
+    }
+    if (resposta.status === 401) {
+      throw new Error("API Key inválida ou ainda não ativada.");
+    }
+    throw new Error(`Erro na API: ${resposta.status}`);
+  }
+
+  const dados = await resposta.json();
+
+  // Extrai apenas os campos que vamos usar e organiza num objeto limpo
+  return {
+    cidade: dados.name,
+    temperatura: Math.round(dados.main.temp),
+    sensacaoTermica: Math.round(dados.main.feels_like),
+    descricao: dados.weather[0].description,
+    umidade: dados.main.humidity,
+    urlIcone: `https://openweathermap.org/img/wn/${dados.weather[0].icon}@2x.png`,
+  };
+}
+```
+
+Com isso, já é possível adicionar uma opção para exibir os dados retornados em alguam tela existente da aplicação.
+
 ## 5. Referências
 [What is Firebase and how to use it](https://youtu.be/p9pgI3Mg-So?si=ykMC-XR8ayfoT7TV) 
 
