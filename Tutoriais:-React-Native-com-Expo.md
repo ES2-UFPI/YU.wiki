@@ -208,13 +208,14 @@ Esse comando já configura o TypeScript, o ESLint e a estrutura básica de pasta
  
 ```
 meu-app/
-├── app/                  # telas do app (roteamento automático via Expo Router)
 ├── assets/               # imagens, fontes e outros arquivos estáticos
-├── components/           # componentes reutilizáveis
-├── constants/            # valores fixos como cores e tamanhos
-├── tsconfig.json         # configuração do TypeScript
+├── node_modules/         # dependências instaladas (não mexer manualmente)
 ├── app.json              # configuração do Expo (nome, ícone, splash screen)
-└── package.json          # dependências e scripts
+├── App.tsx               # componente raiz do app — ponto de entrada principal
+├── index.ts              # arquivo que registra o app no React Native
+├── package-lock.json     # versões exatas das dependências instaladas
+├── package.json          # dependências e scripts do projeto
+└── tsconfig.json         # configuração do TypeScript
 ```
  
 ### Rodando o projeto
