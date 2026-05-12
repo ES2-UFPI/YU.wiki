@@ -247,10 +247,18 @@ Se a instalação foi bem-sucedida, ao rodar `npx expo start` você deve ver:
 3. A tela inicial do template exibindo "Open up App.tsx to start working on your app!"
  
 ---
- 
+# Videos
+
+1 - [Preparação do Ambiente](https://www.youtube.com/watch?v=4FqU3lEHfDQ)
+
+
+
+---
+
 ## Referências
  
 - [Documentação oficial do Expo](https://docs.expo.dev)
 - [Documentação do React Native](https://reactnative.dev/docs/environment-setup)
 - [Video de apoio](https://youtu.be/PtADuGJDlVw?si=KeE9sagQE6H-zJAr)
 - [Documentação Node.js](https://nodejs.org/docs/latest/api/)
+***
