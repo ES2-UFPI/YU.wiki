@@ -373,7 +373,27 @@ A OpenWeatherMap é uma API REST que fornece dados meteorológicos em tempo real
 3. Após o login, clique no seu nome de usuário → "My API Keys"
 4. Copie a chave padrão chamada Default
 
-### 3.2 Criando um serviço de clima
+3.2 Testando a API no navegador
+Antes de chamar a API no código, confirme que sua chave está funcionando colando esta URL diretamente no navegador (substitua SUA_KEY pela chave copiada):
+```bash
+https://api.openweathermap.org/data/2.5/weather?q=Teresina&appid=SUA_KEY&units=metric&lang=pt_br
+```
+Se a chave estiver válida, o retorno será um JSON como este:
+```
+json
+
+{
+  "weather": [{ "description": "céu limpo", "icon": "01d" }],
+  "main": {
+    "temp": 34.5,
+    "feels_like": 38.2,
+    "humidity": 45
+  },
+  "name": "Teresina"
+}
+```
+
+### 3.3 Criando um serviço de clima
 
 Para exemplificar melhor a utilização da API, criaremos o weather.ts:
 
@@ -426,7 +446,151 @@ export async function getClima(cidade: string): Promise<DadosClima> {
 }
 ```
 
-Com isso, já é possível adicionar uma opção para exibir os dados retornados em alguam tela existente da aplicação.
+Com isso, já é possível adicionar uma opção para exibir os dados retornados em alguam tela existente da aplicação, como por exemplo, a tela exibida após o Login no nosso exemplo anterior do uso do Firebase. Atualize o HomeScreen.tsx (nome dado ao arquivo da tela do exemplo no Firebase) para incluir o botão de clima e exibir os dados retornados pela API. Substitua o conteúdo do arquivo pelo código abaixo:
+
+```bash
+// src/screens/HomeScreen.tsx (atualizado com clima)
+
+import React, { useState } from "react";
+import {
+  View,
+  Text,
+  TouchableOpacity,
+  ActivityIndicator,
+  Image,
+  StyleSheet,
+  Alert,
+  ScrollView,
+} from "react-native";
+import { signOut } from "firebase/auth";
+import { auth } from "../services/firebase";
+import { getClima, DadosClima } from "../services/weather";
+
+interface Props {
+  email: string;
+}
+
+export default function HomeScreen({ email }: Props) {
+  const [clima, setClima] = useState<DadosClima | null>(null);
+  const [buscando, setBuscando] = useState(false);
+
+  async function handleBuscarClima() {
+    setBuscando(true);
+    setClima(null);
+    try {
+      const dados = await getClima("Teresina");
+      setClima(dados);
+    } catch (erro: any) {
+      Alert.alert("Erro ao buscar clima", erro.message);
+    } finally {
+      setBuscando(false);
+    }
+  }
+
+  async function handleLogout() {
+    try {
+      await signOut(auth);
+    } catch {
+      Alert.alert("Erro", "Não foi possível sair. Tente novamente.");
+    }
+  }
+
+  return (
+    <ScrollView contentContainerStyle={styles.container}>
+      <View style={styles.cabecalho}>
+        <Text style={styles.saudacao}>Olá! 👋</Text>
+        <Text style={styles.email}>{email}</Text>
+      </View>
+
+      {/* Botão que aciona a chamada à API */}
+      <TouchableOpacity
+        style={[styles.botaoClima, buscando && styles.desabilitado]}
+        onPress={handleBuscarClima}
+        disabled={buscando}
+      >
+        <Text style={styles.botaoClimaTexto}>
+          {buscando ? "Buscando..." : "🌤 Ver clima de Teresina"}
+        </Text>
+      </TouchableOpacity>
+
+      {buscando && (
+        <ActivityIndicator size="large" color="#1a73e8" style={{ marginVertical: 24 }} />
+      )}
+
+      {/* Cartão exibido após receber os dados da API */}
+      {clima && !buscando && (
+        <View style={styles.cartaoClima}>
+          <Text style={styles.nomeCidade}>{clima.cidade}</Text>
+          <Image source={{ uri: clima.urlIcone }} style={styles.icone} resizeMode="contain" />
+          <Text style={styles.temperatura}>{clima.temperatura}°C</Text>
+          <Text style={styles.descricao}>{clima.descricao}</Text>
+          <View style={styles.detalheRow}>
+            <View style={styles.detalheItem}>
+              <Text style={styles.detalheLabel}>Sensação</Text>
+              <Text style={styles.detalheValor}>{clima.sensacaoTermica}°C</Text>
+            </View>
+            <View style={styles.detalheItem}>
+              <Text style={styles.detalheLabel}>Umidade</Text>
+              <Text style={styles.detalheValor}>{clima.umidade}%</Text>
+            </View>
+          </View>
+        </View>
+      )}
+
+      <TouchableOpacity style={styles.botaoSair} onPress={handleLogout}>
+        <Text style={styles.botaoSairTexto}>Sair da conta</Text>
+      </TouchableOpacity>
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: { flexGrow: 1, padding: 28, paddingTop: 64, backgroundColor: "#fff" },
+  cabecalho: { marginBottom: 28 },
+  saudacao: { fontSize: 28, fontWeight: "bold", color: "#1a1a1a" },
+  email: { fontSize: 13, color: "#888", marginTop: 4 },
+  botaoClima: {
+    backgroundColor: "#1a73e8",
+    padding: 16,
+    borderRadius: 12,
+    alignItems: "center",
+    marginBottom: 16,
+  },
+  botaoClimaTexto: { color: "#fff", fontWeight: "700", fontSize: 16 },
+  desabilitado: { opacity: 0.6 },
+  cartaoClima: {
+    backgroundColor: "#f0f7ff",
+    borderRadius: 16,
+    padding: 24,
+    alignItems: "center",
+    marginBottom: 24,
+  },
+  nomeCidade: { fontSize: 22, fontWeight: "bold", color: "#1a1a2e", marginBottom: 4 },
+  icone: { width: 90, height: 90 },
+  temperatura: { fontSize: 52, fontWeight: "bold", color: "#1a73e8", lineHeight: 60 },
+  descricao: {
+    fontSize: 16,
+    color: "#555",
+    textTransform: "capitalize",
+    marginBottom: 16,
+    marginTop: 4,
+  },
+  detalheRow: { flexDirection: "row", gap: 24 },
+  detalheItem: { alignItems: "center" },
+  detalheLabel: { fontSize: 12, color: "#999", marginBottom: 2 },
+  detalheValor: { fontSize: 18, fontWeight: "600", color: "#333" },
+  botaoSair: {
+    backgroundColor: "#d93025",
+    padding: 16,
+    borderRadius: 12,
+    alignItems: "center",
+    marginTop: "auto",
+    marginBottom: 16,
+  },
+  botaoSairTexto: { color: "#fff", fontWeight: "700", fontSize: 16 },
+});
+```
+Resultado: após o login, o usuário clica em "Ver clima de Teresina", o app consulta a API e exibe temperatura, descrição, sensação térmica e umidade.
 
 ## 4. Deploy no Railway
 O Railway é uma plataforma de infraestrutura gerenciada que detecta automaticamente projetos Node.js e faz o deploy via Git. 
