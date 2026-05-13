@@ -449,8 +449,6 @@ export async function getClima(cidade: string): Promise<DadosClima> {
 Com isso, já é possível adicionar uma opção para exibir os dados retornados em alguam tela existente da aplicação, como por exemplo, a tela exibida após o Login no nosso exemplo anterior do uso do Firebase. Atualize o HomeScreen.tsx (nome dado ao arquivo da tela do exemplo no Firebase) para incluir o botão de clima e exibir os dados retornados pela API. Substitua o conteúdo do arquivo pelo código abaixo:
 
 ```bash
-// src/screens/HomeScreen.tsx (atualizado com clima)
-
 import React, { useState } from "react";
 import {
   View,
