@@ -590,47 +590,9 @@ const styles = StyleSheet.create({
 ```
 Resultado: após o login, o usuário clica em "Ver clima de Teresina", o app consulta a API e exibe temperatura, descrição, sensação térmica e umidade.
 
-## 4. Deploy no Railway
-O Railway é uma plataforma de infraestrutura gerenciada que detecta automaticamente projetos Node.js e faz o deploy via Git. 
-
-Antes de inicializar, lembre-se de ter as seguintes dependencias intaladas:
-```bash
-npm install express
-npm install --save-dev typescript ts-node @types/express @types/node
-```
-
-### 4.1. Criando o projeto no Railway
-
-1. Acesse [railway.app](https://railway.app/) e clique em "Start a New Project"
-2. Escolha "Deploy from GitHub repo"
-3. Autorize o Railway a acessar seus repositórios do GitHub (se for a primeira vez)
-4. Selecione o repositório do projeto desejado
-5. O Railway detecta automaticamente que é um projeto Node.js e inicia o primeiro deploy
-
-Durante o deploy, o Railway executa em sequência:
-
-```bash
-npm install        ← instala as dependências
-npm run build      ← compila o TypeScript (gera a pasta dist/)
-npm start          ← executa node dist/index.js
-```
-
-Acompanhe cada etapa em tempo real clicando na aba "Deployments" → no deploy em andamento → aba "Build Logs".
-
-### 4.2. Verificando o deploy e testando a URL pública
-Após o deploy terminar com sucesso (status "Success" em verde na aba Deployments), gere a URL pública:
-
-1. No painel do projeto, clique no serviço Node.js
-2. Vá até a aba "Settings" → "Networking"
-3. Clique em "Generate Domain"
-
-## 5. Referências
+## 4. Referências
 [What is Firebase and how to use it](https://youtu.be/p9pgI3Mg-So?si=ykMC-XR8ayfoT7TV) 
 
 [AUTENTICAÇÃO DO FIREBASE COM EMAIL E SENHA](https://youtu.be/LI0YcHMu9P4?si=pEDkUav7Mr0riV-k)
 
 [How to Use Open Weather API & Test with Postman for Beginners | Tutorial & Step-by-step Guide](https://youtu.be/Fks_QxwVpW8?si=1HV_0SVO4XxtPRIQ)
-
-[Railway - documentação de deploy](https://docs.railway.com/)
-
-[Deploy Grátis de API Node.js na Railway: Guia Complet](https://youtu.be/3MqCa9tTHL4?si=flMdxOePDLFL3_2u)
