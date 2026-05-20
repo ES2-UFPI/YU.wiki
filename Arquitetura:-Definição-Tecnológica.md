@@ -12,7 +12,7 @@ O gerenciamento de estado global é realizado pelo **Zustand**, escolhido por su
 
 No suporte à lógica de back-end, adotamos o **Node.js (v20)** com o framework **Express (5)**. Esta escolha mantém a homogeneidade da linguagem e aproveita um vasto repositório de bibliotecas. A persistência de dados é gerida pelo **PostgreSQL (16)**, um banco relacional robusto que, através do suporte a **JSONB**, permite armazenar de forma eficiente os dados semiestruturados provenientes de sensores e climas.
 
-A comunicação entre a aplicação e o banco ocorre através do **Prisma ORM**, que gera um *client* fortemente tipado com base no esquema de dados, garantindo que as modificações na Infraestrutura não quebrem o contrato com o Domínio. Para o *deploy* e hospedagem da API e banco de dados, utilizamos plataformas como **Railway** ou **Render**, que oferecem esteiras de CI/CD simplificadas para o nosso MVP.
+A comunicação entre a aplicação e o banco ocorre através do **Prisma ORM**, que gera um *client* fortemente tipado com base no esquema de dados, garantindo que as modificações na Infraestrutura não quebrem o contrato com o Domínio. 
 
 ## Serviços Externos e Integrações
 
@@ -31,4 +31,3 @@ A comunicação entre camadas é feita via **Axios**, padronizando o tratamento 
 | **ORM** | Prisma | 5.x | Type safety e migrações declarativas. |
 | **Auth** | Firebase Auth | v10 | Gestão de identidade e autenticação JWT. |
 | **Clima** | OpenWeatherMap | v3 | Dados contextuais para recomendações. |
-| **Deployment** | Railway / Render | - | Infraestrutura gerenciada e deploy via Git. |
