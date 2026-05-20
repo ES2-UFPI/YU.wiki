@@ -590,7 +590,10 @@ const styles = StyleSheet.create({
 ```
 Resultado: após o login, o usuário clica em "Ver clima de Teresina", o app consulta a API e exibe temperatura, descrição, sensação térmica e umidade.
 
-## 4. Referências
+## 4. Video Tutorial
+[TUTORIAL](https://drive.google.com/drive/folders/1N-2cOSLO2jPlwUs_DAhAFcaWowSkp36S?usp=drive_link)
+
+## 5. Referências
 [What is Firebase and how to use it](https://youtu.be/p9pgI3Mg-So?si=ykMC-XR8ayfoT7TV) 
 
 [AUTENTICAÇÃO DO FIREBASE COM EMAIL E SENHA](https://youtu.be/LI0YcHMu9P4?si=pEDkUav7Mr0riV-k)
