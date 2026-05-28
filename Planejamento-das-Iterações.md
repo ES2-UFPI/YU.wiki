@@ -18,11 +18,11 @@
 
 | Descrição | Valor |
 |---|---|
-| Data de Início | DD/MM/AAAA |
+| Data de Início | 28/05/2026 |
 | Data de Término | DD/MM/AAAA |
-| Total de Pontos | XX |
-| Duração | XX dias |
-| Líder | Nome |
+| Total de Pontos | 32 |
+| Duração | 14 dias |
+| Líder | [Samuel Henrique](https://github.com/samuelhgs12) |
 
 ---
 
