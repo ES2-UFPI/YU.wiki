@@ -39,11 +39,11 @@
 ## História Planejada do Sprint
 | Backlog Item | Issues | Pontos | Responsável | Finalizada |
 |---|---|---|---|---|
-| Criar tela de seleção de objetivos de bem-estar | #23 | 3 | [João Pedro](https://github.com/vilarinhojoaope) | - [x] Sim |
-| Definir os objetivos disponíveis | #24 | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12) | - [x] Sim |
-| Criar endpoint para salvar os objetivos do usuário | #25 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] Sim |
-| Criar endpoint para consultar os objetivos salvos | #26 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] Sim |
-| Integrar frontend com os endpoints de objetivos | #27 | 13 | [Lucas Viana](https://github.com/lucasvsts) [Samuel Henrique](https://github.com/samuelhgs12) | - [x] Sim |
+| Criar tela de seleção de objetivos de bem-estar | #23 | 3 | [João Pedro](https://github.com/vilarinhojoaope) | - [x] |
+| Definir os objetivos disponíveis | #24 | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| - [x] |
+| Criar endpoint para salvar os objetivos do usuário | #25 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] |
+| Criar endpoint para consultar os objetivos salvos | #26 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] |
+| Integrar frontend com os endpoints de objetivos | #27 | 13 | [Lucas Viana](https://github.com/lucasvsts) [Samuel Henrique](https://github.com/samuelhgs12)| - [x] |
 ---
 
 ## Sprint Review
