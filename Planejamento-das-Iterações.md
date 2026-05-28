@@ -37,9 +37,8 @@
 ---
 
 ## História Planejada do Sprint
-
-| Casos de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada |
-|---|---|---|---|---|---|
-| Caso de uso | Nome da tarefa | #X, #Y | X | Responsável(is) | Sim/Não |
+| Backlog Item | Issues | Pontos | Responsável | Finalizada |
+|---|---|---|---|---|
+| Nome do item | #X, #Y | X | Responsável(is) | - [x] |
 
 ---
