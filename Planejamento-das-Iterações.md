@@ -30,9 +30,10 @@
 
 | Papel | Nome |
 |---|---|
-| Cargo/Função | Nome |
-| Cargo/Função | Nome |
-
+| Desenvolvedor e Avaliador | [João Pedro](https://github.com/vilarinhojoaope) |
+| Desenvolvedor e Avaliador | [Lucas Viana](https://github.com/lucasvsts) |
+| Desenvolvedor e Avaliador | [Kayke Cristofer](https://github.com/kaykeCristofer) |
+| Desenvolvedor e Scrum Master | [Samuel Henrique](https://github.com/samuelhgs12) |
 ---
 
 ## História Planejada do Sprint
