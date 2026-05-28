@@ -45,3 +45,12 @@
 | Criar endpoint para consultar os objetivos salvos | #26 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] |
 | Integrar frontend com os endpoints de objetivos | #27 | 13 | [Lucas Viana](https://github.com/lucasvsts) [Samuel Henrique](https://github.com/samuelhgs12)| - [x] |
 ---
+
+## Sprint Review
+###Planejado
+* Criar tela de seleção de objetivos de bem-estar: Desenvolver a tela onde o usuário poderá visualizar e selecionar seus objetivos de bem-estar. A tela deve apresentar as categorias disponíveis de forma clara e acessível, com suporte a seleção múltipla e pesquisa da categoria.
+* Definir os objetivos disponíveis: Levantar, definir e cadastrar no sistema as categorias de objetivos de bem-estar que serão disponibilizadas ao usuário na tela de seleção.
+* Criar endpoint para salvar os objetivos do usuário: Implementar a rota/serviço responsável por receber e persistir os objetivos selecionados pelo usuário, associando-os ao seu perfil.
+* Criar endpoint para consultar os objetivos salvos: Implementar a rota/serviço que retorna os objetivos de bem-estar previamente definidos pelo usuário, permitindo que o frontend os exiba corretamente.
+* Integrar frontend com os endpoints de objetivos: Conectar a tela de seleção de objetivos aos endpoints de salvar e consultar, garantindo que os dados fluam corretamente entre interface e servidor.
+---
