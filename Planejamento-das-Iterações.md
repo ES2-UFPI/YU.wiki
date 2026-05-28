@@ -8,7 +8,7 @@
 
 | Data | Versão | Descrição | Ator |
 |---|---|---|---|
-| 28/05/2026 | 1.0 | Sprint 1: Planejamento | [Nome](https://github.com/samuelhgs12) |
+| 28/05/2026 | 1.0 | Sprint 1: Planejamento | [Samuel Henrique](https://github.com/samuelhgs12) |
 
 ---
 
