@@ -39,15 +39,15 @@
 ## História Planejada do Sprint
 | Backlog Item | Issues | Pontos | Responsável | Finalizada |
 |---|---|---|---|---|
-| Criar tela de seleção de objetivos de bem-estar | #23 | 3 | [João Pedro](https://github.com/vilarinhojoaope) | - [x] |
-| Definir os objetivos disponíveis | #24 | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| - [x] |
-| Criar endpoint para salvar os objetivos do usuário | #25 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] |
-| Criar endpoint para consultar os objetivos salvos | #26 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] |
-| Integrar frontend com os endpoints de objetivos | #27 | 13 | [Lucas Viana](https://github.com/lucasvsts) [Samuel Henrique](https://github.com/samuelhgs12)| - [x] |
+| Criar tela de seleção de objetivos de bem-estar | #23 | 3 | [João Pedro](https://github.com/vilarinhojoaope) | - [x] Sim |
+| Definir os objetivos disponíveis | #24 | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12) | - [x] Sim |
+| Criar endpoint para salvar os objetivos do usuário | #25 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] Sim |
+| Criar endpoint para consultar os objetivos salvos | #26 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] Sim |
+| Integrar frontend com os endpoints de objetivos | #27 | 13 | [Lucas Viana](https://github.com/lucasvsts) [Samuel Henrique](https://github.com/samuelhgs12) | - [x] Sim |
 ---
 
 ## Sprint Review
-###Planejado
+### Planejado
 * Criar tela de seleção de objetivos de bem-estar: Desenvolver a tela onde o usuário poderá visualizar e selecionar seus objetivos de bem-estar. A tela deve apresentar as categorias disponíveis de forma clara e acessível, com suporte a seleção múltipla e pesquisa da categoria.
 * Definir os objetivos disponíveis: Levantar, definir e cadastrar no sistema as categorias de objetivos de bem-estar que serão disponibilizadas ao usuário na tela de seleção.
 * Criar endpoint para salvar os objetivos do usuário: Implementar a rota/serviço responsável por receber e persistir os objetivos selecionados pelo usuário, associando-os ao seu perfil.
