@@ -39,6 +39,8 @@
 ## História Planejada do Sprint
 | Backlog Item | Issues | Pontos | Responsável | Finalizada |
 |---|---|---|---|---|
-| Nome do item | #X, #Y | X | Responsável(is) | - [x] |
-
+| Criar tela de seleção de objetivos de bem-estar | #23 | 3 | [João Pedro](https://github.com/vilarinhojoaope) | - [x] |
+| Definir os objetivos disponíveis | #24 | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| - [x] |
+| Criar endpoint para salvar os objetivos do usuário | #25 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] |
+| Criar endpoint para consultar os objetivos salvos | #26 | 3 | [Kayke Cristofer](https://github.com/kaykeCristofer) | - [x] |
 ---
