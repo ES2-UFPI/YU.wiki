@@ -26,7 +26,7 @@ A comunicação entre camadas é feita via **Axios**, padronizando o tratamento 
 | **Mobile** | React Native + Expo | SDK 51 | Agilidade no acesso a sensores e APIs nativas. |
 | **Estado** | Zustand | 4.x | Gerenciamento de estado leve e escalável. |
 | **Animação** | Reanimated | 3.x | Fluidez do mascote em thread nativa. |
-| **Backend** | Node.js + Express | v24.15 / v5 | Ecossistema unificado e alta performance. |
+| **Backend** | Node.js + Express | v24.15 / v5.2.1 | Ecossistema unificado e alta performance. |
 | **Banco de Dados** | PostgreSQL | 18.3 | Suporte a dados relacionais e JSONB. |
 | **ORM** | Prisma | 7.x | Type safety e migrações declarativas. |
 | **Auth** | Firebase Auth | v10 | Gestão de identidade e autenticação JWT. |
