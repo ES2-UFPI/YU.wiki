@@ -1,8 +1,6 @@
 # Atalhos
 
 - [1ª Iteração](#1ª-iteração)
-- [2ª Iteração](#2ª-iteração)
-- [3ª Iteração](#3ª-iteração)
 
 ---
 
