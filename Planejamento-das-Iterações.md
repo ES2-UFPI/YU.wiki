@@ -8,7 +8,7 @@
 
 | Data | Versão | Descrição | Ator |
 |---|---|---|---|
-| DD/MM/AAAA | X.X | Descrição da revisão | Nome |
+| 28/05/2026 | 1.0 | Sprint 1: Planejamento | Nome |
 
 ---
 
