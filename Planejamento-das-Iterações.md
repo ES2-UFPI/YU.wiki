@@ -57,6 +57,8 @@
 
 
 ## Sprint Review
+![alt](https://github.com/user-attachments/assets/672f6316-4874-4b06-81d1-5f4fa2544933)
+
 ### Planejado
 * Criar tela de seleção de objetivos de bem-estar: Desenvolver a tela onde o usuário poderá visualizar e selecionar seus objetivos de bem-estar. A tela deve apresentar as categorias disponíveis de forma clara e acessível, com suporte a seleção múltipla e pesquisa da categoria.
 * Definir os objetivos disponíveis: Levantar, definir e cadastrar no sistema as categorias de objetivos de bem-estar que serão disponibilizadas ao usuário na tela de seleção.
@@ -64,11 +66,10 @@
 * Criar endpoint para consultar os objetivos salvos: Implementar a rota/serviço que retorna os objetivos de bem-estar previamente definidos pelo usuário, permitindo que o frontend os exiba corretamente.
 * Integrar frontend com os endpoints de objetivos: Conectar a tela de seleção de objetivos aos endpoints de salvar e consultar, garantindo que os dados fluam corretamente entre interface e servidor.
 ### Implementado
-escrever aqui
+Todas as atividades planejadas foram implementadas.
 
 ***
 ## Sprint Retrospective
-![alt](https://github.com/user-attachments/assets/672f6316-4874-4b06-81d1-5f4fa2544933)
 
 ### Problemas identificaos
 * Dificuldade em estipular os custos das atividades corretamente por falta de conhecimento prévio das tecnologias utilizadas.
