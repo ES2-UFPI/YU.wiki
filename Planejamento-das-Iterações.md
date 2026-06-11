@@ -19,7 +19,7 @@
 | Descrição | Valor |
 |---|---|
 | Data de Início | 28/05/2026 |
-| Data de Término | DD/MM/AAAA |
+| Data de Término | 11/06/2026 |
 | Total de Pontos | 29 |
 | Duração | 14 dias |
 | Líder | [Samuel Henrique](https://github.com/samuelhgs12) |
@@ -39,10 +39,10 @@
 ## História Planejada do Sprint
 | Backlog Item | Issues | Pontos | Responsável | Finalizada |
 |---|---|---|---|---|
-| Criar tela de seleção de objetivos de bem-estar | #23 | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| Não |
-| Definir os objetivos disponíveis | #24 | 3 |[Lucas Viana](https://github.com/lucasvsts) [Kayke Cristofer](https://github.com/kaykeCristofer) | Não |
-| Criar endpoint para salvar os objetivos do usuário | #25 | 5 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| Não |
-| Criar endpoint para consultar os objetivos salvos | #26 | 5 | [Lucas Viana](https://github.com/lucasvsts) [Kayke Cristofer](https://github.com/kaykeCristofer)  | Não |
+| Criar tela de seleção de objetivos de bem-estar | #23 | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| <ul><li>- [x] </li></ul>|
+| Definir os objetivos disponíveis | #24 | 3 |[Lucas Viana](https://github.com/lucasvsts) [Kayke Cristofer](https://github.com/kaykeCristofer) | <ul><li>- [x] </li></ul> |
+| Criar endpoint para salvar os objetivos do usuário | #25 | 5 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| <ul><li>- [x] </li></ul> |
+| Criar endpoint para consultar os objetivos salvos | #26 | 5 | [Lucas Viana](https://github.com/lucasvsts) [Kayke Cristofer](https://github.com/kaykeCristofer)  | <ul><li>- [x] </li></ul> |
 | Integrar frontend com os endpoints de objetivos | #27 | 13 | [Lucas Viana](https://github.com/lucasvsts) [Samuel Henrique](https://github.com/samuelhgs12)| Não |
 ---
 
@@ -50,10 +50,10 @@
 
 | Aluno | O que realizou | Nota
 |---|---|---|
-| [João Pedro](https://github.com/vilarinhojoaope) | a | n
-| [Lucas Viana](https://github.com/lucasvsts) | a | n
-| [Kayke Cristofer](https://github.com/kaykeCristofer) | a | n
-| [Samuel Henrique](https://github.com/samuelhgs12) | a | n
+| [João Pedro](https://github.com/vilarinhojoaope) | Executou as tarefas de frontend com êxito | 1.0
+| [Lucas Viana](https://github.com/lucasvsts) | Exerceu as tarefas do backend perfeitamente | 1.0
+| [Kayke Cristofer](https://github.com/kaykeCristofer) | Exerceu as tarefas de backend com êxito | 1.0
+| [Samuel Henrique](https://github.com/samuelhgs12) | Exerceu as tarefas de frontend e liderança do projeto com maestria | 1.0
 
 
 ## Sprint Review
@@ -68,11 +68,14 @@ escrever aqui
 
 ***
 ## Sprint Retrospective
- escrever aqui
-### Problemas identificaos
- escrever aqui
-### Ações para Melhoria
-escrever aqui
+![alt](https://github.com/user-attachments/assets/672f6316-4874-4b06-81d1-5f4fa2544933)
 
-## Observações Finais
-escrever aqui
+### Problemas identificaos
+* Dificuldade em estipular os custos das atividades corretamente por falta de conhecimento prévio das tecnologias utilizadas.
+* Dificuldade em preparar o ambiente de desenvolvimento — falta de clareza sobre o que precisava ser instalado enquanto o grupo trabalhava no front-end ou back-end.
+* As issues escolhidas foram pensadas com perspectiva de desenvolvedor, não necessariamente agregando valor claro para o cliente.
+### Ações para Melhoria
+* Dividir melhor os custos das atividades, levando em conta o nível de familiaridade de cada membro com as tecnologias envolvidas.
+* Atualizar a documentação do projeto, incluindo instruções claras de configuração do ambiente para todos os membros.
+* Escrever commits mais descritivos, facilitando o entendimento do histórico de mudanças por toda a equipe.
+* Priorizar issues com base no valor entregue ao cliente, garantindo que cada tarefa tenha um impacto claro e perceptível para o usuário final.
