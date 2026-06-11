@@ -9,6 +9,8 @@
 | Data | Versão | Descrição | Ator |
 |---|---|---|---|
 | 28/05/2026 | 1.0 | Sprint 1: Planejamento | [Samuel Henrique](https://github.com/samuelhgs12) |
+|---|---|---|---|
+| 11/06/2026 | 2.0 | Sprint 1: Finalização | João Pedro |
 
 ---
 
