@@ -67,12 +67,14 @@
 * Criar endpoint para consultar os objetivos salvos: Implementar a rota/serviço que retorna os objetivos de bem-estar previamente definidos pelo usuário, permitindo que o frontend os exiba corretamente.
 * Integrar frontend com os endpoints de objetivos: Conectar a tela de seleção de objetivos aos endpoints de salvar e consultar, garantindo que os dados fluam corretamente entre interface e servidor.
 ### Implementado
-Todas as atividades planejadas foram implementadas.
+Ao final da Sprint, foram entregues as funcionalidades relacionadas à seleção de objetivos de bem-estar. A tela de seleção foi criada, os objetivos disponíveis foram definidos, os endpoints de salvar e consultar objetivos foram implementados e a integração entre frontend e backend foi realizada.
+
+Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 pontos entregues.
 
 ***
 ## Sprint Retrospective
 
-### Problemas identificaos
+### Problemas identificados
 * Dificuldade em estipular os custos das atividades corretamente por falta de conhecimento prévio das tecnologias utilizadas.
 * Dificuldade em preparar o ambiente de desenvolvimento — falta de clareza sobre o que precisava ser instalado enquanto o grupo trabalhava no front-end ou back-end.
 * As issues escolhidas foram pensadas com perspectiva de desenvolvedor, não necessariamente agregando valor claro para o cliente.
