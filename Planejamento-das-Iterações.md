@@ -135,6 +135,7 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 
 ### Planejado
 
+### Implementado
 
 ***
 ## Sprint Retrospective
