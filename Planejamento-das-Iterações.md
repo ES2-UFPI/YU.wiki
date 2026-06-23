@@ -10,7 +10,7 @@
 |---|---|---|---|
 | 28/05/2026 | 1.0 | Sprint 1: Planejamento | [Samuel Henrique](https://github.com/samuelhgs12) |
 | 11/06/2026 | 2.0 | Sprint 1: Finalização | [João Pedro](https://github.com/vilarinhojoaope)  |
-
+| 23/06/2026 | 3.0 | Sprint 2: Planejamento | [Samuel Henrique](https://github.com/samuelhgs12)  |
 ---
 
 # 1ª Iteração
@@ -83,3 +83,67 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 * Atualizar a documentação do projeto, incluindo instruções claras de configuração do ambiente para todos os membros.
 * Escrever commits mais descritivos, facilitando o entendimento do histórico de mudanças por toda a equipe.
 * Priorizar issues com base no valor entregue ao cliente, garantindo que cada tarefa tenha um impacto claro e perceptível para o usuário final.
+
+***
+
+# 2ª Iteração
+
+## Informações do Sprint
+
+| Descrição | Valor |
+|---|---|
+| Data de Início | 25/06/2026 |
+| Data de Término | 09/06/2026 |
+| Total de Pontos |  |
+| Duração | 14 dias |
+| Líder | [Lucas Viana](https://github.com/lucasvsts) |
+
+---
+
+## Papéis
+
+| Papel | Nome |
+|---|---|
+| Desenvolvedor e Avaliador | [João Pedro](https://github.com/vilarinhojoaope) |
+| Desenvolvedor e Scrum Master | [Lucas Viana](https://github.com/lucasvsts) |
+| Desenvolvedor e Avaliador | [Kayke Cristofer](https://github.com/kaykeCristofer) |
+| Desenvolvedor e Avaliador | [Samuel Henrique](https://github.com/samuelhgs12) |
+---
+
+## História Planejada do Sprint
+| Backlog Item | Issues | Pontos | Responsável | Finalizada |
+|---|---|---|---|---|
+| Criar tela de seleção de objetivos de bem-estar | #23 | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| <ul><li>- [x] </li></ul>|
+| Definir os objetivos disponíveis | #24 | 3 |[Lucas Viana](https://github.com/lucasvsts) [Kayke Cristofer](https://github.com/kaykeCristofer) | <ul><li>- [x] </li></ul> |
+| Criar endpoint para salvar os objetivos do usuário | #25 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer)| <ul><li>- [x] </li></ul> |
+| Criar endpoint para consultar os objetivos salvos | #26 | 5 | [Lucas Viana](https://github.com/lucasvsts) [Kayke Cristofer](https://github.com/kaykeCristofer)  | <ul><li>- [x] </li></ul> |
+| Integrar frontend com os endpoints de objetivos | #27 | 13 | [Lucas Viana](https://github.com/lucasvsts) [Samuel Henrique](https://github.com/samuelhgs12)| <ul><li>- [x] </li></ul> |
+---
+
+## Avaliação de Desempenho
+
+| Aluno | O que realizou | Nota
+|---|---|---|
+| [João Pedro](https://github.com/vilarinhojoaope) | a | n
+| [Lucas Viana](https://github.com/lucasvsts) | a | n
+| [Kayke Cristofer](https://github.com/kaykeCristofer) | a | n
+| [Samuel Henrique](https://github.com/samuelhgs12) |a | n
+
+
+## Sprint Review
+![alt]
+
+### Planejado
+
+
+***
+## Sprint Retrospective
+
+### Problemas identificados
+
+### Ações para Melhoria
+
+
+
+
+***
