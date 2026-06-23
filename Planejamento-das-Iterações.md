@@ -113,7 +113,7 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 ## História Planejada do Sprint
 | Backlog Item | Issues | Pontos | Responsável | Finalizada |
 |---|---|---|---|---|
-| Criar tela de seleção de objetivos de bem-estar | #23 | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| <ul><li>- [x] </li></ul>|
+|Como usuário Quero receber recomendações simples e práticas Para facilitar a execução das atividades | [#29](https://github.com/ES2-UFPI/YU/issues/29), [#30](https://github.com/ES2-UFPI/YU/issues/30), [#31](https://github.com/ES2-UFPI/YU/issues/31), [#32](https://github.com/ES2-UFPI/YU/issues/32), [#33](https://github.com/ES2-UFPI/YU/issues/33), [#34](https://github.com/ES2-UFPI/YU/issues/34), [#35](https://github.com/ES2-UFPI/YU/issues/35), [#36](https://github.com/ES2-UFPI/YU/issues/36), [#37](https://github.com/ES2-UFPI/YU/issues/37), [#38](https://github.com/ES2-UFPI/YU/issues/38)  | 3 | [João Pedro](https://github.com/vilarinhojoaope) [Samuel Henrique](https://github.com/samuelhgs12)| <ul><li>- [x] </li></ul>|
 | Definir os objetivos disponíveis | #24 | 3 |[Lucas Viana](https://github.com/lucasvsts) [Kayke Cristofer](https://github.com/kaykeCristofer) | <ul><li>- [x] </li></ul> |
 | Criar endpoint para salvar os objetivos do usuário | #25 | 5 | [Kayke Cristofer](https://github.com/kaykeCristofer)| <ul><li>- [x] </li></ul> |
 | Criar endpoint para consultar os objetivos salvos | #26 | 5 | [Lucas Viana](https://github.com/lucasvsts) [Kayke Cristofer](https://github.com/kaykeCristofer)  | <ul><li>- [x] </li></ul> |
@@ -131,7 +131,7 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 
 
 ## Sprint Review
-![alt]
+
 
 ### Planejado
 
