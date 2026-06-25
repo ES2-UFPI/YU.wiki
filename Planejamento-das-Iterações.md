@@ -94,7 +94,7 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 |---|---|
 | Data de Início | 25/06/2026 |
 | Data de Término | 09/06/2026 |
-| Total de Pontos |  |
+| Total de Pontos | 157 |
 | Duração | 14 dias |
 | Líder | [Lucas Viana](https://github.com/lucasvsts) |
 
