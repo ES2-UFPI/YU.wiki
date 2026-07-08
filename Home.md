@@ -1,4 +1,4 @@
-![alt](https://media.discordapp.net/attachments/1075287698996219956/1501332558682783814/yulogo_1.jpeg?ex=6a29d4e7&is=6a288367&hm=63a1cf7208de0432684757529092320bf5fab4f3fd89999c5af3344556f25e26&=&format=webp&width=1366&height=490)
+<img width="1093" height="392" alt="yulogo (1)" src="https://github.com/user-attachments/assets/69a56019-a95a-411f-ac89-64bdffe55979" />
 
 ***
 **O YU é uma aplicação que transforma dados do dia a dia em ações para melhorar o bem-estar por meio de um mascote interativo**
