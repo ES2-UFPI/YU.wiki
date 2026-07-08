@@ -1,7 +1,7 @@
 # Atalhos
 
 - [1ª Iteração](#1ª-iteração)
-
+- [2ª Iteração](#2ª-iteração)
 ---
 
 # Histórico de revisões deste documento
@@ -93,7 +93,7 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 | Descrição | Valor |
 |---|---|
 | Data de Início | 25/06/2026 |
-| Data de Término | 09/06/2026 |
+| Data de Término | 09/07/2026 |
 | Total de Pontos | 157 |
 | Duração | 14 dias |
 | Líder | [Lucas Viana](https://github.com/lucasvsts) |
@@ -134,6 +134,24 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 
 ### Implementado
 
+## Padrões de Projetos
+
+### Observer
+
+### Strategy
+
+***
+## Testes e Integração Contínua
+
+### Testes
+
+| Responsavel| PR do Teste |
+|---|---|
+| [João Pedro](https://github.com/vilarinhojoaope) | a 
+| [Lucas Viana](https://github.com/lucasvsts) | a | 
+| [Kayke Cristofer](https://github.com/kaykeCristofer) | [Implementação do Motor de Sugestões](https://github.com/ES2-UFPI/YU/pull/72)| 
+| [Samuel Henrique](https://github.com/samuelhgs12) |[Implementação de Endpoint de registro de objetivo concluido](https://github.com/ES2-UFPI/YU/pull/70)| 
+
 ***
 ## Sprint Retrospective
 
@@ -141,7 +159,4 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 
 ### Ações para Melhoria
 
-
-
-
-***
+## Retrospectiva Geral
