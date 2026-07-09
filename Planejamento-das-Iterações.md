@@ -235,10 +235,10 @@ POST /users/suggestions
 controller chama generateSuggestions(userId, contextProfile)
         ↓
 getSuggestionsFromDecisionEngine monta o UserContext:
-  ├── goals    → vem do contextProfile (banco via #25/#26)
-  ├── weather  → normalizado do clima salvo (#31)
-  ├── location → derivado da localização salva (#30)
-  └── screenTime → derivado do mock (#29)
+  ├── goals    → vem do contextProfile
+  ├── weather  → normalizado do clima salvo
+  ├── location → derivado da localização salva
+  └── screenTime → derivado do mock 
         ↓
 SuggestionEngine.run(catalog, context)
   ├── OfflineStrategy.apply()
