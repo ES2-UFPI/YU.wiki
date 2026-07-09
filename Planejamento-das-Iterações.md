@@ -136,9 +136,77 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 
 ## Padrões de Projetos
 
-### Observer
-
 ### Strategy
+O motor precisa aplicar múltiplos critérios de filtragem e ranqueamento sobre o catálogo de sugestões - objetivos do usuário, clima atual, localização e tempo de tela. O padrão Strategy resolve isso encapsulando cada critério em uma classe isolada, com uma interface comum. O motor orquestra as estratégias em sequência sem conhecer os detalhes internos de cada uma.
+
+Todas as estratégias implementam a mesma interface:
+
+```
+export interface SuggestionStrategy {
+  apply(
+    suggestions: SuggestionCatalogItem[],
+    context: UserContext
+  ): SuggestionCatalogItem[];
+}
+```
+
+Cada estratégia recebe a lista de sugestões e o contexto do usuário, e retorna uma lista filtrada ou reordenada. O motor não sabe o que cada estratégia faz internamente.
+
+O SuggestionEngine é o contexto do padrão Strategy. Ele recebe uma lista de estratégias no construtor e as executa em sequência:
+
+```export class SuggestionEngine {
+  private strategies: SuggestionStrategy[];
+
+  constructor(strategies?: SuggestionStrategy[]) {
+    this.strategies = strategies ?? [
+      new OfflineStrategy(),    
+      new GoalStrategy(),       
+      new WeatherStrategy(),     
+      new LocationStrategy(),    
+      new ScreenTimeStrategy(),  
+    ];
+  }
+
+  run(catalog: SuggestionCatalogItem[], context: UserContext): SuggestionCatalogItem[] {
+    let suggestions = [...catalog];
+
+    for (const strategy of this.strategies) {
+      suggestions = strategy.apply(suggestions, context);
+    }
+
+    return suggestions.slice(0, 5);
+  }
+}
+```
+
+Fluxo principal de uma requisição:
+
+```
+POST /users/suggestions
+        ↓
+controller chama generateSuggestions(userId, contextProfile)
+        ↓
+getSuggestionsFromDecisionEngine monta o UserContext:
+  ├── goals    → vem do contextProfile (banco via #25/#26)
+  ├── weather  → normalizado do clima salvo (#31)
+  ├── location → derivado da localização salva (#30)
+  └── screenTime → derivado do mock (#29)
+        ↓
+SuggestionEngine.run(catalog, context)
+  ├── OfflineStrategy.apply()
+  ├── GoalStrategy.apply()
+  ├── WeatherStrategy.apply()
+  ├── LocationStrategy.apply()
+  └── ScreenTimeStrategy.apply()
+        ↓
+retorna até 5 sugestões ranqueadas
+        ↓
+fallback para cache se motor retornar vazio
+```
+
+A vantagem principal é a extensibilidade, seguindo o princípio Open/Closed do SOLID, o motor está aberto para extensão e fechado para modificação, facilitando a adição de um novo critério de filtragem.
+
+### Observer
 
 ***
 ## Testes e Integração Contínua
