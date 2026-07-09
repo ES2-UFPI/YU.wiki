@@ -121,10 +121,10 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 
 | Aluno | O que realizou | Nota
 |---|---|---|
-| [João Pedro](https://github.com/vilarinhojoaope) | a | n
-| [Lucas Viana](https://github.com/lucasvsts) | a | n
-| [Kayke Cristofer](https://github.com/kaykeCristofer) | a | n
-| [Samuel Henrique](https://github.com/samuelhgs12) |a | n
+| [João Pedro](https://github.com/vilarinhojoaope) | Desenvolveu funcionalidades do frontend, contribuindo para a integração das novas features e implementação da interface do usuário. | 1.0
+| [Lucas Viana](https://github.com/lucasvsts) | Desenvolveu funcionalidades de backend, coordenou a Sprint como Scrum Master e contribuiu para a integração entre os módulos do sistema. | 1.0
+| [Kayke Cristofer](https://github.com/kaykeCristofer) | Implementou funcionalidades de backend, participando da construção da lógica de negócio e integração dos serviços da aplicação. | 1.0
+| [Samuel Henrique](https://github.com/samuelhgs12) | Desenvolveu funcionalidades do frontend, colaborando na implementação das interfaces e integração das funcionalidades planejadas. | 1.0
 
 
 ## Sprint Review
@@ -142,7 +142,7 @@ Feature responsável por fornecer recomendações personalizadas de atividades r
 - desenvolvimento de um motor de decisão para selecionar e ranquear sugestões de acordo com o contexto do usuário;
 - integração com serviços de localização e informações climáticas;
 - armazenamento em cache e suporte ao funcionamento offline;
-- criação do endpoint de recomendações e integração completa entre backend e interface do aplicativo.
+- criação do endpoint de recomendações e integração entre backend e interface do aplicativo.
 
 ---
 
@@ -152,7 +152,7 @@ Feature responsável por permitir que o usuário acompanhe seu desempenho por me
 
 **Principais funcionalidades planejadas:**
 
-- registro das conclusões dos objetivos e cálculo do progresso diário e semanal, incluindo a sequência de dias consecutivos (streak);
+- registro das conclusões de objetivos ou sugestões e cálculo do progresso diário e semanal;
 - implementação do endpoint responsável por disponibilizar os indicadores de progresso;
 - desenvolvimento de componentes visuais para exibição da barra de progresso, sequência de dias consecutivos e taxa semanal de conclusão;
 - criação de uma tela dedicada para apresentação dos indicadores, com suporte ao funcionamento offline.
