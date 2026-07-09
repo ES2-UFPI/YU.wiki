@@ -216,7 +216,7 @@ A vantagem principal é a extensibilidade, seguindo o princípio Open/Closed do 
 | Responsavel| PR do Teste |
 |---|---|
 | [João Pedro](https://github.com/vilarinhojoaope) | a 
-| [Lucas Viana](https://github.com/lucasvsts) | a | 
+| [Lucas Viana](https://github.com/lucasvsts) | [Implementação de endpoint de indicadores de progresso](https://github.com/ES2-UFPI/YU/pull/73) | 
 | [Kayke Cristofer](https://github.com/kaykeCristofer) | [Implementação do Motor de Sugestões](https://github.com/ES2-UFPI/YU/pull/72)| 
 | [Samuel Henrique](https://github.com/samuelhgs12) |[Implementação de Endpoint de registro de objetivo concluido](https://github.com/ES2-UFPI/YU/pull/70)| 
 
