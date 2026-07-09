@@ -11,7 +11,7 @@
 | 28/05/2026 | 1.0 | Sprint 1: Planejamento | [Samuel Henrique](https://github.com/samuelhgs12) |
 | 11/06/2026 | 2.0 | Sprint 1: Finalização | [João Pedro](https://github.com/vilarinhojoaope)  |
 | 23/06/2026 | 3.0 | Sprint 2: Planejamento | [Samuel Henrique](https://github.com/samuelhgs12)  | 
-| -/07/2026 | 4.0 | Sprint 2: Finalização | n |
+| 09/07/2026 | 4.0 | Sprint 2: Finalização | [Lucas Viana](https://github.com/lucasvsts) |
 ---
 
 # 1ª Iteração
@@ -129,7 +129,7 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 
 
 ## Sprint Review
-![alt](https://github.com/user-attachments/assets/a3b8ad33-ed27-49c0-b9bf-00f36f917464) 
+![alt](https://github.com/user-attachments/assets/a8396e91-7858-4b9a-82e9-fd9cfc127754) 
 
 
 ### Planejado
