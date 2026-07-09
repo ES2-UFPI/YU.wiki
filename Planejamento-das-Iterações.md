@@ -129,8 +129,46 @@ Todas as histórias planejadas para a Sprint foram finalizadas, totalizando 29 p
 
 ## Sprint Review
 
-
 ### Planejado
+
+Nesta Sprint foram planejadas três funcionalidades principais, cada uma correspondendo a uma história de usuário do backlog do produto.
+
+#### Recomendações simples e práticas
+
+Feature responsável por fornecer recomendações personalizadas de atividades relacionadas aos objetivos de bem-estar do usuário, considerando informações de contexto, como clima, localização e tempo de uso de aplicativos, além de garantir o funcionamento mesmo sem conexão com a internet.
+
+**Principais funcionalidades planejadas:**
+
+- desenvolvimento de um motor de decisão para selecionar e ranquear sugestões de acordo com o contexto do usuário;
+- integração com serviços de localização e informações climáticas;
+- armazenamento em cache e suporte ao funcionamento offline;
+- criação do endpoint de recomendações e integração completa entre backend e interface do aplicativo.
+
+---
+
+#### Indicadores simples de progresso
+
+Feature responsável por permitir que o usuário acompanhe seu desempenho por meio de indicadores visuais simples e intuitivos, facilitando a visualização da evolução no cumprimento de seus objetivos.
+
+**Principais funcionalidades planejadas:**
+
+- registro das conclusões dos objetivos e cálculo do progresso diário e semanal, incluindo a sequência de dias consecutivos (streak);
+- implementação do endpoint responsável por disponibilizar os indicadores de progresso;
+- desenvolvimento de componentes visuais para exibição da barra de progresso, sequência de dias consecutivos e taxa semanal de conclusão;
+- criação de uma tela dedicada para apresentação dos indicadores, com suporte ao funcionamento offline.
+
+---
+
+#### Mascote virtual interativo
+
+Feature responsável por tornar a experiência do usuário mais motivadora por meio de um mascote virtual capaz de reagir ao progresso e às ações realizadas durante o uso do aplicativo.
+
+**Principais funcionalidades planejadas:**
+
+- definição dos estados visuais e emocionais do mascote, bem como da lógica responsável pela transição entre eles;
+- implementação de animações de repouso, transição entre estados e reações a eventos do usuário;
+- desenvolvimento do componente principal do mascote integrado à tela inicial do aplicativo;
+- implementação de um balão de fala para apresentação das recomendações geradas pelo sistema.
 
 ### Implementado
 
