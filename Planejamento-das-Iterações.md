@@ -173,6 +173,12 @@ Feature responsável por tornar a experiência do usuário mais motivadora por m
 
 ### Implementado
 
+Ao final da Sprint, foram entregues as funcionalidades relacionadas às recomendações de atividades, aos indicadores de progresso e ao mascote virtual do aplicativo. Foi desenvolvido o motor de sugestões com integração aos dados de contexto do usuário, implementados os endpoints necessários para recomendações e indicadores de progresso, além da criação dos componentes visuais e das telas correspondentes no frontend.
+
+Também foram implementadas as funcionalidades do mascote virtual, incluindo seus estados, animações, reações a eventos e integração com a tela principal da aplicação, tornando a experiência do usuário mais interativa e motivadora.
+
+Todas as histórias planejadas para a Sprint foram concluídas, totalizando 157 pontos entregues.
+
 ## Padrões de Projetos
 
 ### Strategy
