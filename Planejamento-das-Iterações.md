@@ -256,6 +256,173 @@ A vantagem principal é a extensibilidade, seguindo o princípio Open/Closed do 
 
 ### Observer
 
+O padrão Observer foi utilizado para desacoplar os eventos do usuário das reações do mascote.
+
+Nesse fluxo, o aplicativo publica eventos globais em um `eventBus`, e a tela principal observa esses eventos para acionar o comportamento correto do mascote.
+
+---
+
+### Subject / Event Bus
+
+Está em:
+
+```
+front-end/src/shared/events/eventBus.ts
+```
+
+O `eventBus` representa o Subject do Observer.
+
+Ele mantém os observers inscritos e notifica todos quando um evento é publicado.
+
+Trechos principais:
+
+```ts
+subscribe(listener)
+publish(event)
+getLastEvent()
+clearLastEvent()
+```
+
+---
+
+## Event Bus Global
+
+Está em:
+
+```
+front-end/src/shared/events/appEvents.ts
+```
+
+Nesse arquivo são definidos os eventos globais do app:
+
+```ts
+export type AppEvent = ...
+export const appEventBus = createEventBus<AppEvent>();
+```
+
+O `appEventBus` é o barramento global usado para publicar e observar eventos do aplicativo.
+
+Eventos principais utilizados:
+
+```
+suggestionCompleted
+streakBroken
+streakRecovered
+```
+
+---
+
+### Publishers
+
+Os publishers são os pontos do sistema que publicam eventos no `appEventBus`.
+
+Em:
+
+```
+front-end/src/screens/Detail.tsx
+```
+
+Quando o usuário conclui uma sugestão real:
+
+```ts
+appEventBus.publish({
+  type: "suggestionCompleted",
+  ...
+});
+```
+
+Também podem ser publicados eventos relacionados à ofensiva:
+
+```
+streakRecovered
+streakBroken
+```
+
+Esses eventos são emitidos por uma tela do app sem que ela precise conhecer diretamente o componente do mascote.
+
+---
+
+### Observer / Subscriber
+
+O principal observer está em:
+
+```
+front-end/src/screens/Home.tsx
+```
+
+A Home observa os eventos globais com:
+
+```ts
+const unsubscribe = appEventBus.subscribe((event) => {
+  ...
+});
+```
+
+Assim, a Home reage aos eventos publicados por outras partes do app sem depender diretamente delas.
+
+---
+
+### Adaptação para o Mascote
+
+Ainda em:
+
+```
+front-end/src/screens/Home.tsx
+```
+
+A função:
+
+```ts
+mapAppEventToMascotEvent(event)
+```
+
+converte eventos globais do app em eventos específicos do mascote:
+
+```
+suggestionCompleted  -> metaCumprida
+streakBroken         -> streakQuebrada
+streakRecovered      -> streakRecuperada
+```
+
+---
+
+### Mascote reagindo
+
+A Home passa o evento convertido para o componente:
+
+```tsx
+<Mascote
+  context={mascotContext}
+  event={mascotEvent}
+  size={360}
+/>
+```
+
+O componente `Mascote`, em:
+
+```
+front-end/src/features/mascot/components/Mascote.tsx
+```
+
+lê o evento recebido:
+
+```ts
+const eventType = event?.type;
+```
+
+e executa a animação reativa correspondente.
+
+---
+
+## Resumo
+
+- `appEventBus` é o Subject.
+- `Detail.tsx` atua como Publisher dos eventos reais de sugestão concluída e ofensiva.
+- `Home.tsx` é o Observer principal.
+- A Home converte `AppEvent` em `MascotEvent`.
+- O `Mascote` recebe o evento e executa a animação correta.
+- O padrão reduz o acoplamento entre a tela de missões, a Home e o mascote.
+
 ***
 ## Testes e Integração Contínua
 
