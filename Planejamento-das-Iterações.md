@@ -188,7 +188,7 @@ O motor precisa aplicar múltiplos critérios de filtragem e ranqueamento sobre 
 
 Todas as estratégias implementam a mesma interface:
 
-```
+```tsx
 export interface SuggestionStrategy {
   apply(
     suggestions: SuggestionCatalogItem[],
@@ -201,7 +201,8 @@ Cada estratégia recebe a lista de sugestões e o contexto do usuário, e retorn
 
 O SuggestionEngine é o contexto do padrão Strategy. Ele recebe uma lista de estratégias no construtor e as executa em sequência:
 
-```export class SuggestionEngine {
+```tsx
+export class SuggestionEngine {
   private strategies: SuggestionStrategy[];
 
   constructor(strategies?: SuggestionStrategy[]) {
@@ -228,7 +229,7 @@ O SuggestionEngine é o contexto do padrão Strategy. Ele recebe uma lista de es
 
 Fluxo principal de uma requisição:
 
-```
+```tsx
 POST /users/suggestions
         ↓
 controller chama generateSuggestions(userId, contextProfile)
