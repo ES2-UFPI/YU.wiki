@@ -258,7 +258,47 @@ A vantagem principal é a extensibilidade, seguindo o princípio Open/Closed do 
 ***
 ## Testes e Integração Contínua
 
+CI Front-end (**.github/workflows/frontend-ci.yml**): Executa validações automatizadas no front-end a cada push ou Pull Request direcionado para a branch dev. O workflow configura o ambiente Node.js, instala as dependências da pasta front-end e executa a validação TypeScript com npx tsc --noEmit, garantindo que erros de tipagem sejam identificados antes da integração do código.
+
+CI Backend (**.github/workflows/backend-ci.yml**): Executa validações automatizadas no backend a cada push ou Pull Request direcionado para a branch dev. O workflow configura o ambiente Node.js, instala as dependências da pasta backend, gera o Prisma Client com npm run prisma:generate e executa a validação TypeScript com npm run build.
+
+Com esses workflows, o projeto passou a ter uma verificação automática tanto do front-end quanto do backend. Assim, qualquer alteração enviada para a branch de desenvolvimento passa pelo GitHub Actions antes de ser integrada. Caso alguma etapa falhe, o Pull Request fica sinalizado com erro, indicando que o problema precisa ser corrigido antes do merge.
+
+```mermaid
+flowchart TD
+    A[Push ou Pull Request para dev] --> B[GitHub Actions inicia os workflows]
+
+    B --> C[CI Front-end]
+    B --> D[CI Backend]
+
+    C --> C1[Configura Node.js]
+    C1 --> C2[Instala dependências do front-end]
+    C2 --> C3[Valida TypeScript do front-end]
+    C3 --> C4{Front-end passou?}
+
+    D --> D1[Configura Node.js]
+    D1 --> D2[Instala dependências do backend]
+    D2 --> D3[Gera Prisma Client]
+    D3 --> D4[Valida TypeScript do backend]
+    D4 --> D5{Backend passou?}
+
+    C4 -- Sim --> E[Front-end aprovado]
+    C4 -- Não --> F[CI falhou]
+
+    D5 -- Sim --> G[Backend aprovado]
+    D5 -- Não --> F
+
+    E --> H{Todas as validações passaram?}
+    G --> H
+
+    H -- Sim --> I[PR apto para revisão e merge]
+    H -- Não --> F
+
+    F --> J[Dev corrige o problema]
+    J --> A
+```
 ### Testes
+
 
 | Responsavel| PR do Teste |
 |---|---|
