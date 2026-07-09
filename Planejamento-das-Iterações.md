@@ -312,6 +312,17 @@ flowchart TD
 
 ### Problemas identificados
 
+* Dificuldade em coordenar a integração entre frontend e backend devido à dependência entre funcionalidades desenvolvidas por diferentes membros da equipe.
+* Necessidade de realizar ajustes durante a implementação para garantir compatibilidade entre componentes, contratos dos endpoints e dados consumidos pelo frontend.
+* Dificuldade em identificar previamente algumas dependências entre issues, o que fez com que certas soluções fossem implementadas de forma provisória até que as funcionalidades base estivessem disponíveis.
+* Uso de dados mockados ou fallback em algumas telas e endpoints enquanto as integrações reais ainda não estavam concluídas, exigindo ajustes posteriores para alinhar o comportamento final.
+
 ### Ações para Melhoria
+
+* Formalizar os contratos de dados descritos nos requisitos das issues em tipos/interfaces compartilhadas entre frontend e backend antes do início da implementação, reduzindo divergências de interpretação entre os times.
+* Utilizar dados mockados que sigam o contrato definido enquanto o endpoint real não está pronto, reduzindo o bloqueio entre membros que dependem de partes ainda não implementadas.
+* Mapear as dependências entre issues antes do início da implementação, priorizando no planejamento a ordem de implementação das funcionalidades base, como modelagem de dados e contexto do usuário.
+* Revisar em conjunto, no planejamento da Sprint, quais issues possuem maior incerteza por dependerem de outras ainda não implementadas, discutindo esses casos com mais atenção antes da implementação.
+
 
 ## Retrospectiva Geral
