@@ -10,7 +10,8 @@
 |---|---|---|---|
 | 28/05/2026 | 1.0 | Sprint 1: Planejamento | [Samuel Henrique](https://github.com/samuelhgs12) |
 | 11/06/2026 | 2.0 | Sprint 1: Finalização | [João Pedro](https://github.com/vilarinhojoaope)  |
-| 23/06/2026 | 3.0 | Sprint 2: Planejamento | [Samuel Henrique](https://github.com/samuelhgs12)  |
+| 23/06/2026 | 3.0 | Sprint 2: Planejamento | [Samuel Henrique](https://github.com/samuelhgs12)  | 
+| -/07/2026 | 4.0 | Sprint 2: Finalização | n |
 ---
 
 # 1ª Iteração
