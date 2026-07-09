@@ -328,12 +328,18 @@ flowchart TD
 
 ## Retrospectiva Geral
 
-Ao longo das duas iterações, a equipe evoluiu tanto na organização do trabalho quanto na integração técnica do projeto. Na primeira Sprint, o foco principal esteve na estrutura inicial do sistema, especialmente na seleção de objetivos de bem-estar e na comunicação básica entre frontend e backend. Já na segunda Sprint, o projeto avançou para funcionalidades mais completas e interdependentes, como sugestões personalizadas, indicadores de progresso e mascote virtual.
+### Prós e Contras do Processo Adotado
 
-Um dos principais aprendizados foi a importância de definir melhor os contratos entre frontend e backend antes da implementação. Algumas funcionalidades dependeram de dados produzidos por outras issues, o que exigiu o uso de mocks, fallbacks e ajustes posteriores para alinhar o comportamento final do sistema.
+Ao longo das duas iterações, a equipe evoluiu tanto na organização do trabalho quanto na integração técnica do projeto. O uso de issues, Pull Requests e divisão por histórias de usuário ajudou a distribuir responsabilidades e acompanhar o andamento das entregas. A adoção de integração contínua também foi um ponto positivo, pois permitiu identificar erros de tipagem e build antes da integração com a branch principal.
 
-Também foi possível perceber uma melhora no processo de desenvolvimento da equipe. Houve maior atenção à definição dos requisitos nas issues, os Pull Requests ficaram mais organizados e houve maior preocupação com validação, testes e integração contínua. A adoção de workflows de CI contribuiu para identificar problemas antes da integração com a branch principal.
+Por outro lado, o processo apresentou dificuldades na coordenação de funcionalidades interdependentes. Algumas issues dependiam de estruturas ou endpoints que ainda estavam em desenvolvimento, o que exigiu o uso de mocks, fallbacks e ajustes posteriores para alinhar o comportamento final do sistema. Também ficou evidente a necessidade de definir melhor os contratos entre frontend e backend antes da implementação.
 
-Como aprendizado para projetos futuros, a equipe reconhece a importância de continuar priorizando o mapeamento de dependências entre issues, a padronização das estruturas de dados compartilhadas e a documentação das decisões técnicas tomadas durante o desenvolvimento. Esses cuidados tendem a reduzir retrabalho e facilitar a integração entre as partes do sistema.
+### Lições Aprendidas
 
-De forma geral, as Sprints permitiram consolidar uma base funcional para o YU, saindo de uma estrutura inicial de objetivos para uma aplicação com sugestões, progresso visual e elementos de engajamento com o usuário.
+Um dos principais aprendizados foi a importância de mapear dependências entre issues antes do início do desenvolvimento. Funcionalidades como sugestões, progresso e mascote dependiam de dados compartilhados, o que tornou necessário alinhar melhor os formatos esperados entre backend e frontend.
+
+A equipe também aprendeu a importância de validar continuamente as mudanças realizadas. O uso de testes, build TypeScript e workflows de CI ajudou a reduzir erros de integração e aumentou a confiança nas entregas realizadas.
+
+### Sugestões de Melhorias para a Disciplina
+
+Como sugestão para a disciplina, seria útil reforçar, já no início do planejamento das Sprints, a prática de mapear dependências entre issues e definir contratos mínimos de dados entre frontend e backend, dado que esse foi o principal ponto de atrito identificado pelo grupo ao longo do projeto.
