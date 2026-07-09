@@ -327,3 +327,13 @@ flowchart TD
 
 
 ## Retrospectiva Geral
+
+Ao longo das duas iterações, a equipe evoluiu tanto na organização do trabalho quanto na integração técnica do projeto. Na primeira Sprint, o foco principal esteve na estrutura inicial do sistema, especialmente na seleção de objetivos de bem-estar e na comunicação básica entre frontend e backend. Já na segunda Sprint, o projeto avançou para funcionalidades mais completas e interdependentes, como sugestões personalizadas, indicadores de progresso e mascote virtual.
+
+Um dos principais aprendizados foi a importância de definir melhor os contratos entre frontend e backend antes da implementação. Algumas funcionalidades dependeram de dados produzidos por outras issues, o que exigiu o uso de mocks, fallbacks e ajustes posteriores para alinhar o comportamento final do sistema.
+
+Também foi possível perceber uma melhora no processo de desenvolvimento da equipe. Houve maior atenção à definição dos requisitos nas issues, os Pull Requests ficaram mais organizados e houve maior preocupação com validação, testes e integração contínua. A adoção de workflows de CI contribuiu para identificar problemas antes da integração com a branch principal.
+
+Como aprendizado para projetos futuros, a equipe reconhece a importância de continuar priorizando o mapeamento de dependências entre issues, a padronização das estruturas de dados compartilhadas e a documentação das decisões técnicas tomadas durante o desenvolvimento. Esses cuidados tendem a reduzir retrabalho e facilitar a integração entre as partes do sistema.
+
+De forma geral, as Sprints permitiram consolidar uma base funcional para o YU, saindo de uma estrutura inicial de objetivos para uma aplicação com sugestões, progresso visual e elementos de engajamento com o usuário.
